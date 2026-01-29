@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="icon" href="img/favicon.ico">
+    <title>Contacts</title>
+    <link rel="stylesheet preload" as="style" href="css/preload.min.css" />
+    <link rel="stylesheet preload" as="style" href="css/icomoon.css" />
+    <link rel="stylesheet preload" as="style" href="css/libs.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/index2.css" />
+    <link rel="stylesheet" href="css/shop.css" />
+    <link rel="stylesheet" href="css/contacts.min.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" />
+    <style>
+		.rq{
+			color:#ff0000;
+			font-size:10pt;
+		}
+		.contacts_form-form_label {
+			margin: 20px 0 5px;
+		}
+		.contacts_form-form_field {
+			margin-bottom: 10px;
+		}
+		.contacts_form-form_field[data-type=message] {
+			min-height: 160px;
+		}
+    </style>
+</head>
+
+<body>
+    <header class="header d-flex flex-wrap align-items-center header_other" data-page="home" data-overlay="true">
+        <div class="container d-flex flex-wrap flex-xl-nowrap align-items-center justify-content-between">
+            <a class="brand header_logo d-flex align-items-center" href="index.html">
+                <img src="img/logo_main.png" alt="Swaraj" />
+            </a>
+            <nav class="header_nav">
+                <ul class="header_nav-list justify-content-end">
+                    <li class="header_nav-list_item">
+                        <a class="nav-link d-inline-flex align-items-center" href="index.html">
+                            Home
+                        </a>
+                    </li>
+                    <li class="header_nav-list_item dropdown">
+                        <a class="nav-link dropdown-toggle d-inline-flex align-items-center" href="#"
+                           data-bs-toggle="collapse" data-bs-target="#shopMenu" aria-expanded="false"
+                           aria-controls="shopMenu">
+                            About Us
+                            <i class="icon-caret_down icon"></i>
+                        </a>
+                        <div class="dropdown-menu collapse" id="shopMenu">
+                            <ul class="dropdown-list">
+                                <li class="list-item nav-item" data-page="shop">
+                                    <a class="dropdown-item" href="Our-journey.html">Our Journey </a>
+                                </li>
+                                <li class="list-item nav-item" data-page="shop2">
+                                    <a class="dropdown-item" href="Profile.html">Profile</a>
+                                </li>
+                                <li class="list-item nav-item" data-page="product">
+                                    <a class="dropdown-item" href="why-choose-us.html">Why Choose Us?</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="header_nav-list_item dropdown">
+                        <a class="nav-link d-inline-flex align-items-center" href="Catalogue.html">
+                            Catalogue
+                        </a>
+                    </li>
+
+                    <li class="header_nav-list_item dropdown">
+                        <a class="nav-link dropdown-toggle d-inline-flex align-items-center" href="#"
+                           data-bs-toggle="collapse" data-bs-target="#pagesMenu" aria-expanded="false"
+                           aria-controls="pagesMenu">
+                            Why Trust Us
+                            <i class="icon-caret_down icon"></i>
+                        </a>
+                        <div class="dropdown-menu collapse" id="pagesMenu">
+                            <ul class="dropdown-list">
+                                <li class="list-item nav-item" data-page="about">
+                                    <a class="dropdown-item" href="empowering-farmer.html">Empowering Farmer </a>
+                                </li>
+                                <li class="list-item nav-item" data-page="team">
+                                    <a class="dropdown-item" href="certificate.html">Certificates </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="header_nav-list_item dropdown">
+                        <a class="nav-link dropdown-toggle d-inline-flex align-items-center" href="#"
+                           data-bs-toggle="collapse" data-bs-target="#pagesMenu" aria-expanded="false"
+                           aria-controls="pagesMenu">
+                            Media
+                            <i class="icon-caret_down icon"></i>
+                        </a>
+                        <div class="dropdown-menu collapse" id="pagesMenu1">
+                            <ul class="dropdown-list">
+                                <li class="list-item nav-item" data-page="about">
+                                    <a class="dropdown-item" href="gallery.html">Images </a>
+                                </li>
+                                <li class="list-item nav-item" data-page="team">
+                                    <a class="dropdown-item" href="video.html"> Videos </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="header_nav-list_item">
+                        <a class="nav-link d-inline-flex align-items-center" href="clients.html">
+                            Clientele
+                        </a>
+                    </li>
+                    <li class="header_nav-list_item">
+                        <a class="nav-link d-inline-flex align-items-center" href="contacts.html">
+                            Contact Us
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <span class="header_trigger d-inline-flex d-xl-none flex-column justify-content-between">
+                <span class="line line--short"></span>
+                <span class="line line"></span>
+                <span class="line line--short"></span>
+                <span class="line line"></span>
+            </span>
+        </div>
+    </header>
+    <header class="page">
+        <div class="page_main container-fluid bg_accent_block">
+            <div class="container">
+                <h1 class="page_header">Contacts</h1>
+                <p class="page_text">
+                    Our friendly customer service team is happy to assist you with any inquiries you may have.
+                </p>
+            </div>
+        </div>
+        <div class="container">
+            <ul class="page_breadcrumbs d-flex flex-wrap">
+                <li class="page_breadcrumbs-item">
+                    <a class="link" href="index.html">Home</a>
+                </li>
+
+                <li class="page_breadcrumbs-item current">
+                    <span>Contacts</span>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <!-- Contacts content start -->
+    <main>
+        <div class="contacts section">
+            <div class="container d-flex flex-wrap flex-xl-nowrap justify-content-between">
+                <div class="contacts_form col-12 col-lg-5">
+                    <div class="contacts_form-header">
+                        <h2 class="contacts_form-header_title">Have any Questions?</h2>
+                        <p class="contacts_form-header_text">
+                            For any query regarding any of our products, contact us here:
+
+                        </p>
+                    </div>
+                    <form id="form1" name="form1" class="contacts_form-form d-flex flex-column" action="SendMail.aspx" method="post" onsubmit="return validateForm()">
+                        <input type="hidden" name="FormName" id="FormName" value="contacts" />
+                        <label class="contacts_form-form_label" for="contactsName">Your Name</label>
+                       
+                        <input class="contacts_form-form_field field required Name" type="text" name="Name" id="Name" placeholder="Your name" onchange=" fallletter(this)" /> <span class="rqName rq text-danger" style="display:none;">* Please Enter only alphabate.</span>
+                        <label class="contacts_form-form_label" for="contactsMobile">Contact No</label>
+                        <input class="contacts_form-form_field field required Mobile" type="number" name="Mobile" id="Mobile" placeholder="Contact Number" pattern="\d{3}[\-]\d{3}[\-]\d{4}" onchange="return fvalid_Mobile()">
+						
+                        <span class="rqMobile rq" style="display:none;">* Please enter a valid mobile number</span>
+
+                        <label class="contacts_form-form_label" for="contactsEmail">Your Email</label>
+                        <input class="contacts_form-form_field field required email" name="Email" id="Email" type="email" data-type="email"
+                               placeholder="you@example.com" onchange="return fvalid_email()" title="* Please provide a valid email address" />
+						
+                        <span class="rqemail rq" style="display:none;">* Please provide a valid email address</span>
+                        <label class="contacts_form-form_label" for="contactsMessage">Message</label>
+                       
+                        <textarea class="contacts_form-form_field field required Message" data-type="message"
+                                  name="Message" id="Message" placeholder="Type Your Message" onchange="fallletter_Message(this)"></textarea>
+						 <span class="rqMessege rq" style="display:none;">* Please Enter only alphabate.</span>
+                        <!--<button class="contacts_form-form_btn btn" name="submit" type="submit">Send a Message</button>-->
+                        <button type="submit" name="submit" class="contacts_form-form_btn btn">Send Message</button>
+                    </form>
+                </div>
+                <div class="contacts_info col-12 col-lg-7">
+                    <!--<div class="mb-5">
+                        <img style="width: 100%;border-radius:16px;"
+                             src="img/contactus.jpg?w=1380&t=st=1666268827~exp=1666269427~hmac=fdb16298b9685ebcbdf0b128baa70d0bd4b9db69755be5c9afbfb52c5f9b6af9"
+                             alt="" />
+                    </div>-->
+                    <ul class="contacts_info-list">
+                        <li class="contacts_info-list_item d-flex flex-column flex-sm-row align-items-center">
+                            <span class="icon d-flex justify-content-center align-items-center">
+                                <i class="icon-location"></i>
+                            </span>
+                            <div class="main d-flex flex-column">
+                                <span>Naka Satrikh, Ayodhya Road, Barabanki</span>
+                                <span>225001 Uttar Pradesh, INDIA</span>
+                            </div>
+                        </li>
+                        <li class="contacts_info-list_item d-flex flex-column flex-sm-row align-items-center">
+                            <span class="icon d-flex justify-content-center align-items-center">
+                                <i class="icon-call"></i>
+                            </span>
+                            <div class="main d-flex flex-column">
+                                <a class="link" href="tel:+91-8887148792">+91-8887148792</a>
+                        </li>
+                        <li class="contacts_info-list_item d-flex flex-column flex-sm-row align-items-center">
+                            <span class="icon d-flex justify-content-center align-items-center">
+                                <i class="icon-envelope_open"></i>
+                            </span>
+                            <div class="main d-flex flex-column">
+                                <a class="link" href="mailto:swaraj@swarajindia.com">swaraj@swarajindia.com</a>
+                            </div>
+                        </li>
+                    </ul>
+                    <ul class="contacts_info-socials d-flex align-items-center justify-content-center justify-content-sm-start">
+                        <li class="list-item">
+                            <a class="link" href="https://www.facebook.com/swarajherbal" target="_blank"
+                               rel="noopener norefferer">
+                                <i class="fa fa-facebook icon" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li class="list-item">
+                            <a class="link" href="https://twitter.com/swarajherbal" target="_blank"
+                               rel="noopener norefferer">
+                                <i class="fa fa-twitter icon" aria-hidden="true"></i>
+                            </a>
+                        </li>
+
+                        <li class="list-item">
+                            <a class="link" href="https://www.linkedin.com/company/swarajherbalplants" target="_blank"
+                               rel="noopener norefferer">
+                                <i class="fa fa-linkedin icon" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li class="list-item">
+                            <a class="link" href="https://www.youtube.com/channel/UC96VEmQik_xDCWb9eJbxcWQ"
+                               target="_blank" rel="noopener norefferer">
+                                <i class="fa fa-youtube-square icon" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Contacts content end -->
+    <footer class="footer">
+        <div class="footer_main section">
+            <div class="container d-flex flex-column flex-md-row flex-wrap flex-xl-nowrap justify-content-xl-between">
+                <div class="footer_main-about footer_main-block col-md-6 col-xl-auto">
+                    <a class="brand footer_main-about_brand d-flex align-items-center" href="index.html">
+                        <img src="img/logo_main_white.png" alt="swaraj footer" style="width: 150px;" />
+                    </a>
+                    <div class="footer_main-about_wrapper">
+                        <p class="text">
+                            Swaraj Herbal Plants Pvt. Ltd. is a renowned name engaged in manufacturing and exporting a
+                            wide range of industrial plants and machinery systems.
+                        </p>
+                        <ul class="socials d-flex align-items-center accent">
+                            <li class="list-item">
+                                <a class="link" href="https://www.facebook.com/swarajherbal" target="_blank"
+                                   rel="noopener norefferer">
+                                    <i class="fa fa-facebook icon" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li class="list-item">
+                                <a class="link" href="https://twitter.com/swarajherbal" target="_blank"
+                                   rel="noopener norefferer">
+                                    <i class="fa fa-twitter icon" aria-hidden="true"></i>
+                                </a>
+                            </li>
+
+                            <li class="list-item">
+                                <a class="link" href="https://www.linkedin.com/company/swarajherbalplants"
+                                   target="_blank" rel="noopener norefferer">
+                                    <i class="fa fa-linkedin icon" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li class="list-item">
+                                <a class="link" href="https://www.youtube.com/channel/UC96VEmQik_xDCWb9eJbxcWQ"
+                                   target="_blank" rel="noopener norefferer">
+                                    <i class="fa fa-youtube-square icon" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer_main-contacts footer_main-block col-md-6 col-xl-auto">
+                    <h4 class="footer_main-contacts_header footer_main-header">Contacts Information</h4>
+                    <ul class="footer_main-contacts_list">
+                        <li class="list-item d-flex align-items-center">
+                            <span class="icon d-flex justify-content-center align-items-center">
+                                <i class="icon-call"></i>
+                            </span>
+                            <div class="wrapper d-flex flex-column">
+                                <a class="link" href="#">+91-8887148792</a>
+                            </div>
+                        </li>
+                        <li class="list-item d-flex align-items-center">
+                            <span class="icon d-flex justify-content-center align-items-center">
+                                <i class="icon-location"></i>
+                            </span>
+                            <div class="wrapper d-flex flex-column">
+                                <span>Naka Satrikh, Ayodhya Road, Barabanki</span>
+                                <span> 225001 Uttar Pradesh, INDIA</span>
+                            </div>
+                        </li>
+                        <li class="list-item d-flex align-items-center">
+                            <span class="icon d-flex justify-content-center align-items-center">
+                                <i class="icon-clock"></i>
+                            </span>
+                            <div class="wrapper d-flex flex-column">
+                                <span>swaraj@swarajindia.com</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer_main-nav footer_main-block col-md-6 col-xl-auto">
+                    <h4 class="footer_main-nav_header footer_main-header">Explore More</h4>
+                    <ul class="footer_main-nav_list d-flex flex-wrap flex-md-column">
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="index.html">
+                                <i class="icon-caret_right accent icon"></i>
+                                Home
+                            </a>
+                        </li>
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="about.html">
+                                <i class="icon-caret_right accent icon"></i>
+                                About us
+                            </a>
+                        </li>
+
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="#">
+                                <i class="icon-caret_right accent icon"></i>
+                                Privacy
+                            </a>
+                        </li>
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="#">
+                                <i class="icon-caret_right accent icon"></i>
+                                Terms & Condition
+                            </a>
+                        </li>
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="contacts.html">
+                                <i class="icon-caret_right accent icon"></i>
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer_main-nav footer_main-block col-md-6 col-xl-auto">
+                    <h4 class="footer_main-nav_header footer_main-header">Products Link</h4>
+                    <ul class="footer_main-nav_list d-flex flex-wrap flex-md-column">
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="mini-distillation-unit.html">
+                                <i class="icon-caret_right accent icon"></i>
+                                Mini Distillation Unit
+                            </a>
+                        </li>
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="field-distillation-unit.html">
+                                <i class="icon-caret_right accent icon"></i>
+                                Field Distillation Unit
+                            </a>
+                        </li>
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="steam-distillation-unit.html">
+                                <i class="icon-caret_right accent icon"></i>
+                                Steam Distillation Unit
+                            </a>
+                        </li>
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="mobile-distillation-unit.html">
+                                <i class="icon-caret_right accent icon"></i>
+                                Mobile Distillation Unit
+                            </a>
+                        </li>
+                        <li class="list-item">
+                            <a class="link d-inline-flex align-items-center" href="#">
+                                <i class="icon-caret_right accent icon"></i>
+                                All Products
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+                <script language="JavaScript" src="https://dunsregistered.dnb.com"
+                        type="text/javascript"></script>
+            </div>
+        </div>
+        <div class="footer_secondary">
+            <div class="container d-flex flex-column-reverse flex-md-row justify-content-center align-items-md-center">
+                <p class="footer_secondary-copyright">
+                    © 2023
+                    <span class="linebreak"> All rights reserved, Swaraj Herbal Plants Pvt. Ltd.</span>
+                </p>
+
+            </div>
+        </div>
+    </footer>
+    <script src="jsa/jquery.min.js"></script>
+  
+    <script src="jsa/Contactus.js"></script>
+</body>
+
+</html>
